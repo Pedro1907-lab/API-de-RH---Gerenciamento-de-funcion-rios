@@ -23,7 +23,7 @@ app.use("/api/funcionarios", async (req, res, next) => {
 app.use("/api/funcionarios", funcionarioRoutes);
 
 app.get("/", (req, res) => {
-  res.json({ mensagem: "Bem-vindo à API de Funcionários-RH", status: "online", documentacao: "/api-docs" });
+  res.redirect("/api-docs");
 });
 
 module.exports = app;
